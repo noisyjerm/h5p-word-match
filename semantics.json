@@ -1,0 +1,46 @@
+[
+  {
+    "label": "Instructions",
+    "importance": "high",
+    "name": "instructions",
+    "type": "text",
+    "widget": "textarea",
+    "placeholder": "Push buttons to see the magic",
+    "default": "Hello %username. Drag a kupu into the matching picture box. Or tap a word, then tap a box.",
+    "description": "How do I use this activity"
+  },
+  {
+    "name": "questions",
+    "type": "list",
+    "label": "Words",
+    "entity": "match",
+    "min": 4,
+    "max": 12,
+    "field": {
+      "name": "matches",
+      "type": "group",
+      "label": "Matches",
+      "fields": [
+        {
+          "name": "word",
+          "type": "text",
+          "label": "Word",
+          "description": "We will drag this word into the matching picture box"
+        },
+        {
+          "name": "answer",
+          "type": "text",
+          "label": "Answer",
+          "description": "The translation of the word."
+        },
+        {
+          "name": "Image",
+          "type": "image",
+          "label": "Matching image",
+          "optional": false,
+          "description": "An image matching the word."
+        }
+      ]
+    }
+  }
+]
